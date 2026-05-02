@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment (never commit secrets)
+.env
+.env.*
+!.env*.example
+
+# Build outputs
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Logs and OS
+*.log
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Cursor / local
+.cursor/
