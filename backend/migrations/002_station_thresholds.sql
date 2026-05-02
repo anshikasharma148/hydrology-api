@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS station_thresholds (
+  id BIGINT AUTO_INCREMENT PRIMARY KEY,
+  station_id VARCHAR(64) NOT NULL,
+  min_discharge DOUBLE NOT NULL,
+  max_discharge DOUBLE NOT NULL,
+  avg_discharge DOUBLE NOT NULL,
+  hysteresis_band DOUBLE NOT NULL DEFAULT 0,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  UNIQUE KEY uq_station_thresholds_station (station_id)
+);
